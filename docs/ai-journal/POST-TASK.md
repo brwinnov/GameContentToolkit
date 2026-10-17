@@ -4,6 +4,24 @@ Add completed tasks directly below this introduction, newest first. Keep each
 entry concise enough for another AI assistant to understand what changed and
 what remains without reading a chat transcript.
 
+## 2026-10-17 - Scaffold the app screenshots gallery
+
+- Request: prepare a page showcasing the app's views and explain browser editing
+  and image uploads.
+- Added `docs/screenshots.html` with Home, Steam, and Settings placeholders,
+  accessible image templates, captions, section links, and instructions for
+  GitHub uploads, editing, local viewing, and optional GitHub Pages publishing.
+- Added `docs/images/screenshots/.gitkeep`; linked and explained the gallery in
+  `README.md`. Allowed this showcase folder through the existing media ignore
+  rule. Refreshed the pre-task snapshot. No app runtime or dependencies changed.
+- Validation: tracked Markdown lint passed; gallery structure, anchor targets,
+  image templates, upload folder, README link, and whitespace checks passed.
+  Browser rendering could not be checked because the Playwright tool transport
+  was unavailable.
+- Remaining: upload sanitised app captures and activate their image markup.
+  GitHub displays HTML source; public rendering requires optional Pages setup,
+  which this task does not enable.
+
 ## 2026-09-03 - Complete housekeeping, fix v0.1.6 tag, drop SignPath
 
 ### Request

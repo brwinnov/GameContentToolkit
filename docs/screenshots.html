@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Screenshots — Game Content Creator Toolkit</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 72rem; margin: auto; padding: 2rem 1rem; line-height: 1.6; }
+    a { color: light-dark(#174ea6, #9cc4ff); }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    section { margin-block: 3rem; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; border-radius: 0.5rem; }
+    figcaption { margin-top: 0.75rem; }
+    .placeholder { padding: 4rem 1rem; border: 2px dashed; border-radius: 0.5rem; text-align: center; }
+    code { overflow-wrap: anywhere; }
+    pre { padding: 1rem; border: 1px solid; border-radius: 0.5rem; overflow-x: auto; }
+    :target { scroll-margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p><a href="https://github.com/brwinnov/GameContentCreatorToolkit">Game Content Creator Toolkit</a></p>
+    <h1>App screenshots</h1>
+    <p>Explore the desktop app's Home, Steam, and Settings views.</p>
+    <p>This gallery is ready for screenshots; the panels below are placeholders, not app captures.</p>
+    <nav aria-label="Screenshot sections">
+      <a href="#home">Home</a>
+      <a href="#steam">Steam</a>
+      <a href="#settings">Settings</a>
+      <a href="#editing">Edit this gallery</a>
+    </nav>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="home-title">
+      <h2 id="home-title">Home</h2>
+      <figure>
+        <!-- Replace the placeholder below with an image after uploading home.png:
+        <a href="images/screenshots/home.png">
+          <img src="images/screenshots/home.png" alt="Home view with the Steam trailer workflow shortcut" loading="lazy">
+        </a>
+        -->
+        <div class="placeholder">Home screenshot coming soon</div>
+        <figcaption>The starting point for the toolkit's available workflows.</figcaption>
+      </figure>
+    </section>
+    <section id="steam" aria-labelledby="steam-title">
+      <h2 id="steam-title">Steam</h2>
+      <figure>
+        <!-- Replace the placeholder below with an image after uploading steam.png:
+        <a href="images/screenshots/steam.png">
+          <img src="images/screenshots/steam.png" alt="Steam view showing a game lookup and official trailer choices" loading="lazy">
+        </a>
+        -->
+        <div class="placeholder">Steam screenshot coming soon</div>
+        <figcaption>Look up a Steam game, select official trailers, and save local MP4 files.</figcaption>
+      </figure>
+    </section>
+    <section id="settings" aria-labelledby="settings-title">
+      <h2 id="settings-title">Settings</h2>
+      <figure>
+        <!-- Replace the placeholder below with an image after uploading settings.png:
+        <a href="images/screenshots/settings.png">
+          <img src="images/screenshots/settings.png" alt="Settings view with media-engine status and theme customisation" loading="lazy">
+        </a>
+        -->
+        <div class="placeholder">Settings screenshot coming soon</div>
+        <figcaption>Manage ffmpeg/ffprobe and customise the app's appearance.</figcaption>
+      </figure>
+    </section>
+    <section id="editing" aria-labelledby="editing-title">
+      <h2 id="editing-title">Edit this gallery in your browser</h2>
+      <p>This is a static HTML page, not an in-app screen or an upload service.
+        Images are uploaded to the repository through GitHub.</p>
+      <ol>
+        <li>Capture the app views. Remove personal folder paths, account details, and other private information before uploading.</li>
+        <li>On GitHub, select your working branch and open <code>docs/images/screenshots/</code>.
+          Choose <strong>Add file → Upload files</strong>, then drop in your PNG, JPG, or WebP images.
+          Suggested names: <code>home.png</code>, <code>steam.png</code>, and <code>settings.png</code>.
+          Commit the upload to that branch.</li>
+        <li>Open <code>docs/screenshots.html</code> on the same branch and click the pencil
+          (<strong>Edit this file</strong>). In each section, remove the placeholder
+          <code>&lt;div class="placeholder"&gt;…&lt;/div&gt;</code> and replace the entire
+          comment block with its enclosed <code>&lt;a&gt;</code> and <code>&lt;img&gt;</code> markup.</li>
+        <li>Match both <code>href</code> and <code>src</code> to the uploaded filename,
+          including its extension and capitalisation. Keep the path relative to this page,
+          such as <code>images/screenshots/home.png</code>. Update the image's
+          <code>alt</code> description and the <code>&lt;figcaption&gt;</code> text to match the capture.</li>
+        <li>Commit the edit. Repeat for the other views, or copy a section and give it
+          unique <code>id</code> and <code>aria-labelledby</code> values to add another view.</li>
+      </ol>
+      <p>For example, after uploading <code>home.png</code>, replace its placeholder and comment with:</p>
+      <pre><code>&lt;a href="images/screenshots/home.png"&gt;
+  &lt;img src="images/screenshots/home.png"
+       alt="Home view with the Steam trailer workflow shortcut" loading="lazy"&gt;
+&lt;/a&gt;</code></pre>
+      <p>GitHub's file viewer shows HTML source, not the rendered gallery.
+        To preview locally, download or check out the repository and open
+        <code>docs/screenshots.html</code> in a browser, keeping the image folders alongside it.</p>
+      <h3>Optional: publish with GitHub Pages</h3>
+      <p>A repository administrator can open <strong>Settings → Pages</strong>, choose
+        <strong>Deploy from a branch</strong>, select the branch containing the gallery
+        (normally <code>main</code>) and the <code>/docs</code> folder, then save.
+        Do not replace an existing Pages configuration without checking it first.</p>
+      <p>After a successful Pages deployment, the gallery will be available at
+        <a href="https://brwinnov.github.io/GameContentCreatorToolkit/screenshots.html">https://brwinnov.github.io/GameContentCreatorToolkit/screenshots.html</a>.
+        This scaffold does not enable Pages automatically. Changes must reach the selected
+        publishing branch and deploy before they appear on the public page.</p>
+    </section>
+  </main>
+</body>
+</html>

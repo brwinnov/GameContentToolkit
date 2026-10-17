@@ -24,6 +24,29 @@ Windows remains the primary validation target for day-to-day installer testing.
 This project is not only a script anymore; the main experience is now the
 Tauri desktop application in the `app/` folder.
 
+## App screenshots
+
+The [screenshots gallery](docs/screenshots.html) has ready-to-fill sections for
+Home, Steam, and Settings, with browser-editing and image-upload instructions.
+It is a standalone HTML page: GitHub shows its source rather than rendering it.
+Open it locally in a browser, or optionally publish it using GitHub Pages as
+described on the page.
+
+To add captures entirely through GitHub:
+
+1. Select your working branch and open `docs/images/screenshots/`.
+2. Choose **Add file → Upload files**, upload `home.png`, `steam.png`, and
+   `settings.png` (or your own filenames), and commit.
+3. Open `docs/screenshots.html` on the same branch and click the pencil to edit.
+   Replace each placeholder and its adjacent comment with the image markup
+   provided inside that comment. Match both `href` and `src` to your filenames.
+4. Update the alt text and captions, then commit. Preview the rendered page
+   locally or on Pages after the publishing branch deploys.
+
+Remove personal paths and other private information from screenshots before
+uploading. The gallery documents the app UI; it does not add a screenshot
+download feature to the desktop app.
+
 ## Current status
 
 Current release: `0.1.6`

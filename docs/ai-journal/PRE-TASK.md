@@ -1,6 +1,6 @@
 # Pre-Task Context
 
-Last refreshed: 2026-09-03
+Last refreshed: 2026-10-17
 
 Read this file before starting repository work. Verify its claims against the
 current worktree because source code and Git history remain authoritative.
@@ -32,6 +32,12 @@ current worktree because source code and Git history remain authoritative.
 - Settings provides editable Default and NavyWhite1 themes plus user-created
   themes. Explicit updates, Save As, rename/delete, colour customisations, and
   startup choice persist in WebView storage; Default cannot be renamed/deleted.
+- `docs/screenshots.html` is a standalone app showcase with Home, Steam, and
+  Settings placeholders. Upload captures to `docs/images/screenshots/` and
+  replace the placeholders using the embedded image templates. Browser-editing
+  instructions are on the page and in `README.md`; Pages publishing is optional
+  and has not been enabled by this scaffold. The next gallery action is to add
+  real captures, not to implement Steam screenshot downloads.
 
 ## Current Planning State
 

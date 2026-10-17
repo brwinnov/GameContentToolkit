@@ -16,6 +16,9 @@ logs/*
 # ── Downloaded media / script output (never commit review-copy assets) ────
 trailers/
 images/
+!/docs/images/
+/docs/images/*
+!/docs/images/screenshots/
 *_trailers/
 NMS_trailers/
 downloads/
